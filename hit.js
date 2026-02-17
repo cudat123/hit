@@ -14,7 +14,7 @@ let latest_result_100 = {
   Xuc_xac_3: 0,
   Tong: 0,
   Ket_qua: "Chưa có",
-  id: "djtuancon",
+  id: "tiendat",
 };
 
 let latest_result_101 = {
@@ -24,7 +24,7 @@ let latest_result_101 = {
   Xuc_xac_3: 0,
   Tong: 0,
   Ket_qua: "Chưa có",
-  id: "tiendataox",
+  id: "tiendat",
 };
 
 let history_100 = [];
@@ -111,7 +111,7 @@ async function pollApi(gid, is_md5) {
                 Xuc_xac_3: d3,
                 Tong: total,
                 Ket_qua: ket_qua,
-                id: "@tiendataox",
+                id: "tiendat",
               };
 
               updateResult(latest_result_100, history_100, result);
